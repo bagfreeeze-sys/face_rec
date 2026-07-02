@@ -1,0 +1,278 @@
+/* ID Verification Card */
+.id-card-wrap {
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.id-card {
+  border-radius: var(--fr-radius-lg);
+  overflow: hidden;
+  background: var(--fr-surface);
+  border: 1px solid var(--fr-border);
+  box-shadow: var(--fr-shadow);
+}
+
+.id-card--logout {
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+.id-card-header {
+  text-align: center;
+  padding: 0.85rem 1rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.id-card-header--verified {
+  background: linear-gradient(135deg, #0891b2, #06b6d4);
+}
+
+.id-card-header--logout {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+}
+
+.id-card-header-sub {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+  opacity: 0.85;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.id-card-body {
+  padding: 1.5rem 1.25rem 1.25rem;
+  text-align: center;
+}
+
+.id-card-photo-wrap {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.id-card-photo {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--fr-surface-elevated);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.id-card-role-badge {
+  position: absolute;
+  top: 0;
+  right: -8px;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.id-card-role-badge--student {
+  background: #3b82f6;
+}
+
+.id-card-role-badge--staff {
+  background: #10b981;
+}
+
+.id-card-role-badge--visitor {
+  background: #64748b;
+}
+
+.id-card-status-dot {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  color: #fff;
+  border: 3px solid var(--fr-surface);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.id-card-status-dot--in {
+  background: var(--fr-success);
+}
+
+.id-card-status-dot--out {
+  background: var(--fr-danger);
+}
+
+.id-card-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--fr-text);
+  margin: 0 0 0.25rem;
+}
+
+.id-card-id {
+  font-size: 0.8rem;
+  color: var(--fr-text-muted);
+  margin: 0 0 0.75rem;
+}
+
+.id-card-grade {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.85rem;
+  background: rgba(59, 130, 246, 0.1);
+  border-radius: 999px;
+  color: #60a5fa;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.id-card-info {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 0 0 1rem;
+}
+
+.id-card-info--student {
+  color: #60a5fa;
+}
+
+.id-card-info--staff {
+  color: #34d399;
+}
+
+.id-card-info--visitor {
+  color: var(--fr-text-muted);
+}
+
+.id-card-times {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: var(--fr-radius);
+  border: 1px solid var(--fr-border);
+}
+
+.id-card-time-block {
+  text-align: center;
+}
+
+.id-card-time-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--fr-text-muted);
+  margin: 0 0 0.35rem;
+}
+
+.id-card-time-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.id-card-time-value--in {
+  color: var(--fr-success);
+}
+
+.id-card-time-value--out {
+  color: var(--fr-danger);
+}
+
+.id-card-time-value--pending {
+  color: var(--fr-text-muted);
+}
+
+.id-card-clock {
+  margin-top: 1rem;
+  padding: 0.85rem;
+  background: rgba(6, 182, 212, 0.08);
+  border: 1px solid rgba(6, 182, 212, 0.15);
+  border-radius: var(--fr-radius);
+}
+
+.id-card-clock-label {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--fr-text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.id-card-clock-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--fr-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.id-card-footer {
+  padding: 0.75rem;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.2);
+  border-top: 1px solid var(--fr-border);
+}
+
+.id-card-footer-text {
+  font-size: 0.75rem;
+  color: var(--fr-text-muted);
+  margin: 0;
+}
+
+/* Empty card variant */
+.id-card-empty {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  background: var(--fr-surface);
+  border: 1px dashed var(--fr-border);
+  border-radius: var(--fr-radius-lg);
+}
+
+.id-card-empty-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1rem;
+  background: rgba(148, 163, 184, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--fr-text-muted);
+  font-size: 2rem;
+}
+
+.id-card-empty-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--fr-text);
+  margin: 0 0 0.35rem;
+}
+
+.id-card-empty-desc {
+  font-size: 0.85rem;
+  color: var(--fr-text-muted);
+  margin: 0;
+}

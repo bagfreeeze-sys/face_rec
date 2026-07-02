@@ -1,0 +1,55 @@
+/* src/components/overview/overview.css */
+.overview-container {
+  padding: 2rem;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.overview-container h2 {
+  font-weight: 700;
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+}
+
+.c1 {
+  border-radius: 1.5rem !important;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.c1:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2) !important;
+}
+
+.c2 {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.05)
+  );
+}
+
+.bg-primary {
+  background: linear-gradient(135deg, #007bff, #0056b3) !important;
+}
+.bg-success {
+  background: linear-gradient(135deg, #28a745, #1e7e34) !important;
+}
+.bg-info {
+  background: linear-gradient(135deg, #17a2b8, #117a8b) !important;
+}
+
+.c3 {
+  font-size: 3.5rem !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.c4 {
+  font-size: 1.4rem !important;
+  letter-spacing: 1px;
+}
